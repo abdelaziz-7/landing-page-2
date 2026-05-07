@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elite Real Estate | Marketing & Project Management</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💎</text></svg>">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">ELITE</div>
+      <div class="preloader-bar"></div>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor"></div>
+  <div class="cursor-dot"></div>
+
+  <!-- Ambient Shadow Lights Orbs -->
+  <div class="bg-glow-orb orb-primary"></div>
+  <div class="bg-glow-orb orb-success"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <div class="nav-logo-icon">E</div>
+        <div class="nav-logo-text">Elite <span>Real Estate</span></div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active" data-key="nav-home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-key="nav-about">About</a></li>
+        <li><a href="#services" class="nav-link" data-key="nav-services">Services</a></li>
+        <li><a href="#projects" class="nav-link" data-key="nav-projects">Projects</a></li>
+        <li><a href="#team" class="nav-link" data-key="nav-team">Team</a></li>
+        <li><a href="#contact" class="nav-link" data-key="nav-contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="lang-toggle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px; height:16px;"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>العربية</span>
+        </button>
+        <a href="#contact" class="nav-cta" data-key="nav-cta">Get Started</a>
+      </div>
+
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="#home" class="nav-link" data-key="mob-home">Home</a>
+    <a href="#about" class="nav-link" data-key="mob-about">About</a>
+    <a href="#services" class="nav-link" data-key="mob-services">Services</a>
+    <a href="#projects" class="nav-link" data-key="mob-projects">Projects</a>
+    <a href="#team" class="nav-link" data-key="mob-team">Team</a>
+    <a href="#contact" class="nav-link" data-key="mob-contact">Contact</a>
+    <button class="lang-toggle" onclick="document.querySelector('.nav-actions .lang-toggle').click()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px; height:16px;"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      <span>العربية</span>
+    </button>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            <span data-key="hero-badge">🏆 #1 Real Estate Company in the Region</span>
+          </div>
+          <h1 class="hero-title">
+            <span data-key="hero-title1">Building Your</span><br>
+            <span class="highlight" data-key="hero-highlight">Dream Future</span><br>
+            <span data-key="hero-title2">In Real Estate</span>
+          </h1>
+          <p class="hero-desc" data-key="hero-desc">We specialize in real estate marketing and project management with over 15 years of experience delivering exceptional results for investors and property owners across the region.</p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn-primary" data-key="hero-btn1">Explore Projects →</a>
+            <button class="btn-secondary" data-key="hero-btn2">▶ Watch Video</button>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <h3 data-key="hero-stat1-num">500+</h3>
+              <p data-key="hero-stat1-label">Projects Completed</p>
+            </div>
+            <div class="hero-stat">
+              <h3 data-key="hero-stat2-num">98%</h3>
+              <p data-key="hero-stat2-label">Client Satisfaction</p>
+            </div>
+            <div class="hero-stat">
+              <h3 data-key="hero-stat3-num">$2B+</h3>
+              <p data-key="hero-stat3-label">Investment Managed</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card-main">
+            <div class="hero-building">
+              <div class="building">
+                <div class="building-windows">
+                  <div class="building-window"></div><div class="building-window"></div>
+                  <div class="building-window"></div><div class="building-window"></div>
+                  <div class="building-window"></div><div class="building-window"></div>
+                </div>
+              </div>
+              <div class="building">
+                <div class="building-windows">
+                  <div class="building-window"></div><div class="building-window"></div>
+                  <div class="building-window"></div><div class="building-window"></div>
+                  <div class="building-window"></div><div class="building-window"></div>
+                  <div class="building-window"></div><div class="building-window"></div>
+                </div>
+              </div>
+              <div class="building">
+                <div class="building-windows">
+                  <div class="building-window"></div><div class="building-window"></div>
+                  <div class="building-window"></div><div class="building-window"></div>
+                  <div class="building-window"></div><div class="building-window"></div>
+                </div>
+              </div>
+              <div class="building">
+                <div class="building-windows">
+                  <div class="building-window"></div><div class="building-window"></div>
+                  <div class="building-window"></div><div class="building-window"></div>
+                  <div class="building-window"></div><div class="building-window"></div>
+                  <div class="building-window"></div><div class="building-window"></div>
+                </div>
+              </div>
+              <div class="building">
+                <div class="building-windows">
+                  <div class="building-window"></div><div class="building-window"></div>
+                  <div class="building-window"></div><div class="building-window"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-floating-card hero-floating-card-1">
+            <div class="floating-card-icon">📈</div>
+            <div class="floating-card-title">ROI Growth</div>
+            <div class="floating-card-value">+42%</div>
+          </div>
+
+          <div class="hero-floating-card hero-floating-card-2">
+            <div class="floating-card-icon">🏢</div>
+            <div class="floating-card-title">Properties Sold</div>
+            <div class="floating-card-value">1,250+</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image reveal-left">
+          <div class="about-img-wrapper">
+            <div class="about-img-pattern"></div>
+            <div class="about-img-content">
+              <div class="about-img-icon">🏗️</div>
+              <div class="about-img-text" data-key="about-img-text">Innovation & Excellence</div>
+            </div>
+          </div>
+          <div class="about-experience-badge">
+            <h3 data-key="about-exp-years">15+</h3>
+            <p data-key="about-exp-label">Years Experience</p>
+          </div>
+        </div>
+
+        <div class="about-content reveal-right">
+          <div class="section-badge" data-key="about-badge">About Us</div>
+          <h2>
+            <span data-key="about-title1">Excellence in Real Estate</span><br>
+            <span data-key="about-title2">Marketing & Management</span>
+          </h2>
+          <p data-key="about-desc">With a legacy of innovation and integrity, we've established ourselves as the premier partner for real estate ventures. Our comprehensive approach combines market expertise with cutting-edge marketing strategies.</p>
+
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="about-feature-icon">📊</div>
+              <div>
+                <h4 data-key="about-f1-title">Strategic Planning</h4>
+                <p data-key="about-f1-desc">Data-driven market analysis</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon">📢</div>
+              <div>
+                <h4 data-key="about-f2-title">Premium Marketing</h4>
+                <p data-key="about-f2-desc">High-impact campaigns</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon">🔧</div>
+              <div>
+                <h4 data-key="about-f3-title">Project Management</h4>
+                <p data-key="about-f3-desc">End-to-end oversight</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon">💰</div>
+              <div>
+                <h4 data-key="about-f4-title">Investment Advisory</h4>
+                <p data-key="about-f4-desc">Maximize your returns</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#services" class="btn-primary">Our Services →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge" data-key="services-badge">Our Services</div>
+        <h2 class="section-title" data-key="services-title">Comprehensive <span class="highlight">Solutions</span></h2>
+        <p class="section-desc" data-key="services-desc">We offer a full spectrum of real estate services designed to maximize your investment potential and streamline project delivery.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">🏢</div>
+          <h3 data-key="service1-title">Real Estate Marketing</h3>
+          <p data-key="service1-desc">Strategic marketing campaigns that showcase properties to the right audience through digital and traditional channels.</p>
+          <a href="#" class="service-link" data-key="service1-link">Learn More →</a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">📋</div>
+          <h3 data-key="service2-title">Project Management</h3>
+          <p data-key="service2-desc">End-to-end project oversight ensuring timely delivery, budget compliance, and quality standards are met.</p>
+          <a href="#" class="service-link" data-key="service2-link">Learn More →</a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">📐</div>
+          <h3 data-key="service3-title">Property Valuation</h3>
+          <p data-key="service3-desc">Accurate market assessments using advanced analytics and deep local market knowledge.</p>
+          <a href="#" class="service-link" data-key="service3-link">Learn More →</a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">💹</div>
+          <h3 data-key="service4-title">Investment Consulting</h3>
+          <p data-key="service4-desc">Expert guidance on real estate investment opportunities with comprehensive risk analysis and ROI projections.</p>
+          <a href="#" class="service-link" data-key="service4-link">Learn More →</a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">🔑</div>
+          <h3 data-key="service5-title">Property Management</h3>
+          <p data-key="service5-desc">Complete property management services including tenant relations, maintenance, and financial reporting.</p>
+          <a href="#" class="service-link" data-key="service5-link">Learn More →</a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">⚖️</div>
+          <h3 data-key="service6-title">Legal Advisory</h3>
+          <p data-key="service6-desc">Professional legal support for real estate transactions, contracts, and regulatory compliance.</p>
+          <a href="#" class="service-link" data-key="service6-link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge" data-key="projects-badge">Our Portfolio</div>
+        <h2 class="section-title" data-key="projects-title">Featured <span class="highlight">Projects</span></h2>
+        <p class="section-desc" data-key="projects-desc">Explore our diverse portfolio of successful real estate projects spanning residential, commercial, and mixed-use developments.</p>
+      </div>
+
+      <div class="projects-filter reveal">
+        <button class="filter-btn active" data-filter="all" data-key="filter-all">All</button>
+        <button class="filter-btn" data-filter="residential" data-key="filter-residential">Residential</button>
+        <button class="filter-btn" data-filter="commercial" data-key="filter-commercial">Commercial</button>
+        <button class="filter-btn" data-filter="mixed" data-key="filter-mixed">Mixed Use</button>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card reveal" data-category="residential">
+          <div class="project-image">
+            <div class="project-img-bg" style="background: linear-gradient(135deg, #1e1b4b, #312e81); display: flex; align-items: center; justify-content: center; font-size: 4rem;">🏙️</div>
+            <div class="project-overlay">
+              <div class="project-overlay-btn">→</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-category" data-key="project1-cat">Residential</div>
+            <h3 data-key="project1-title">Skyline Residences</h3>
+            <p data-key="project1-desc">Luxury apartments with panoramic city views</p>
+            <div class="project-meta">
+              <div class="project-meta-item">📐 <span data-key="meta-area">Area</span>: 45,000 sqft</div>
+              <div class="project-meta-item">🏠 <span data-key="meta-units">Units</span>: 120</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="commercial">
+          <div class="project-image">
+            <div class="project-img-bg" style="background: linear-gradient(135deg, #0d1117, #161b22); display: flex; align-items: center; justify-content: center; font-size: 4rem;">🏢</div>
+            <div class="project-overlay">
+              <div class="project-overlay-btn">→</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-category" data-key="project2-cat">Commercial</div>
+            <h3 data-key="project2-title">Business Tower</h3>
+            <p data-key="project2-desc">Premium office space in the heart of downtown</p>
+            <div class="project-meta">
+              <div class="project-meta-item">📐 <span data-key="meta-area">Area</span>: 80,000 sqft</div>
+              <div class="project-meta-item">🏠 <span data-key="meta-units">Units</span>: 45</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="mixed">
+          <div class="project-image">
+            <div class="project-img-bg" style="background: linear-gradient(135deg, #022c22, #064e3b); display: flex; align-items: center; justify-content: center; font-size: 4rem;">🌿</div>
+            <div class="project-overlay">
+              <div class="project-overlay-btn">→</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-category" data-key="project3-cat">Mixed Use</div>
+            <h3 data-key="project3-title">Marina Bay Complex</h3>
+            <p data-key="project3-desc">Waterfront mixed-use development</p>
+            <div class="project-meta">
+              <div class="project-meta-item">📐 <span data-key="meta-area">Area</span>: 120,000 sqft</div>
+              <div class="project-meta-item">🏠 <span data-key="meta-units">Units</span>: 200</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="residential">
+          <div class="project-image">
+            <div class="project-img-bg" style="background: linear-gradient(135deg, #111827, #1f2937); display: flex; align-items: center; justify-content: center; font-size: 4rem;">🏡</div>
+            <div class="project-overlay">
+              <div class="project-overlay-btn">→</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-category" data-key="project4-cat">Residential</div>
+            <h3 data-key="project4-title">Palm Gardens</h3>
+            <p data-key="project4-desc">Exclusive villa community with resort amenities</p>
+            <div class="project-meta">
+              <div class="project-meta-item">📐 <span data-key="meta-area">Area</span>: 250,000 sqft</div>
+              <div class="project-meta-item">🏠 <span data-key="meta-units">Units</span>: 85</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="commercial">
+          <div class="project-image">
+            <div class="project-img-bg" style="background: linear-gradient(135deg, #0f172a, #1e293b); display: flex; align-items: center; justify-content: center; font-size: 4rem;">⚡</div>
+            <div class="project-overlay">
+              <div class="project-overlay-btn">→</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-category" data-key="project5-cat">Commercial</div>
+            <h3 data-key="project5-title">Innovation Hub</h3>
+            <p data-key="project5-desc">State-of-the-art technology park</p>
+            <div class="project-meta">
+              <div class="project-meta-item">📐 <span data-key="meta-area">Area</span>: 95,000 sqft</div>
+              <div class="project-meta-item">🏠 <span data-key="meta-units">Units</span>: 30</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="mixed">
+          <div class="project-image">
+            <div class="project-img-bg" style="background: linear-gradient(135deg, #18181b, #27272a); display: flex; align-items: center; justify-content: center; font-size: 4rem;">🌆</div>
+            <div class="project-overlay">
+              <div class="project-overlay-btn">→</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-category" data-key="project6-cat">Mixed Use</div>
+            <h3 data-key="project6-title">City Center Mall</h3>
+            <p data-key="project6-desc">Retail and entertainment destination</p>
+            <div class="project-meta">
+              <div class="project-meta-item">📐 <span data-key="meta-area">Area</span>: 180,000 sqft</div>
+              <div class="project-meta-item">🏠 <span data-key="meta-units">Units</span>: 150</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card reveal">
+          <div class="stat-icon">📈</div>
+          <div class="stat-number" data-target="500" data-suffix="+">0</div>
+          <div class="stat-label" data-key="stat1-label">Projects Completed</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-icon">🤝</div>
+          <div class="stat-number" data-target="1200" data-suffix="+">0</div>
+          <div class="stat-label" data-key="stat2-label">Happy Clients</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-icon">👥</div>
+          <div class="stat-number" data-target="85" data-suffix="+">0</div>
+          <div class="stat-label" data-key="stat3-label">Team Members</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-icon">🏆</div>
+          <div class="stat-number" data-target="35" data-suffix="+">0</div>
+          <div class="stat-label" data-key="stat4-label">Awards Won</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge" data-key="testimonials-badge">Testimonials</div>
+        <h2 class="section-title" data-key="testimonials-title">What Our <span class="highlight">Clients Say</span></h2>
+        <p class="section-desc" data-key="testimonials-desc">Hear from our valued clients about their experience working with us.</p>
+      </div>
+
+      <div class="testimonials-slider reveal-scale">
+        <div class="testimonials-track">
+          <div class="testimonial-card">
+            <div class="testimonial-inner">
+              <div class="testimonial-quote">"</div>
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text" data-key="t1-text">Working with this team was an exceptional experience. Their market knowledge and professional approach helped us achieve a 40% increase in property value within just 6 months.</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">AR</div>
+                <div class="testimonial-author-info">
+                  <h4 data-key="t1-name">Ahmad Al-Rashid</h4>
+                  <p data-key="t1-role">CEO, Gulf Investments</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-inner">
+              <div class="testimonial-quote">"</div>
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text" data-key="t2-text">The project management expertise is unmatched. They delivered our $50M development on time and under budget. I wouldn't trust anyone else with our real estate portfolio.</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">SM</div>
+                <div class="testimonial-author-info">
+                  <h4 data-key="t2-name">Sarah Mitchell</h4>
+                  <p data-key="t2-role">Director, Prime Properties</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-inner">
+              <div class="testimonial-quote">"</div>
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text" data-key="t3-text">Their marketing strategies transformed our property sales. We sold 85% of units before completion. The team's dedication and innovative approach set them apart from competitors.</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">MH</div>
+                <div class="testimonial-author-info">
+                  <h4 data-key="t3-name">Mohammed Hassan</h4>
+                  <p data-key="t3-role">Founder, Elite Developers</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonials-nav">
+          <button class="test-prev">←</button>
+          <button class="test-next">→</button>
+        </div>
+
+        <div class="testimonials-dots">
+          <div class="testimonials-dot active"></div>
+          <div class="testimonials-dot"></div>
+          <div class="testimonials-dot"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="section team" id="team">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge" data-key="team-badge">Our Team</div>
+        <h2 class="section-title" data-key="team-title">Meet the <span class="highlight">Experts</span></h2>
+        <p class="section-desc" data-key="team-desc">Our talented team brings together decades of combined experience in real estate, marketing, and project management.</p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-card reveal">
+          <div class="team-image">
+            <div class="team-avatar">👨‍💼</div>
+            <div class="team-social">
+              <a href="#">in</a>
+              <a href="#">𝕏</a>
+              <a href="#">✉</a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h3 data-key="member1-name">James Anderson</h3>
+            <p data-key="member1-role">CEO & Founder</p>
+          </div>
+        </div>
+
+        <div class="team-card reveal">
+          <div class="team-image">
+            <div class="team-avatar">👩‍💼</div>
+            <div class="team-social">
+              <a href="#">in</a>
+              <a href="#">𝕏</a>
+              <a href="#">✉</a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h3 data-key="member2-name">Layla Khalil</h3>
+            <p data-key="member2-role">Head of Marketing</p>
+          </div>
+        </div>
+
+        <div class="team-card reveal">
+          <div class="team-image">
+            <div class="team-avatar">👨‍💻</div>
+            <div class="team-social">
+              <a href="#">in</a>
+              <a href="#">𝕏</a>
+              <a href="#">✉</a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h3 data-key="member3-name">Omar Al-Farsi</h3>
+            <p data-key="member3-role">Project Director</p>
+          </div>
+        </div>
+
+        <div class="team-card reveal">
+          <div class="team-image">
+            <div class="team-avatar">👩‍🔬</div>
+            <div class="team-social">
+              <a href="#">in</a>
+              <a href="#">𝕏</a>
+              <a href="#">✉</a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h3 data-key="member4-name">Emma Richards</h3>
+            <p data-key="member4-role">Investment Advisor</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners Section -->
+  <section class="partners">
+    <div style="overflow: hidden;">
+      <div class="partners-track">
+        <div class="partner-logo">🏛️ Gulf Bank</div>
+        <div class="partner-logo">🏗️ BuildCorp</div>
+        <div class="partner-logo">🌍 Global Properties</div>
+        <div class="partner-logo">📊 MarketPro</div>
+        <div class="partner-logo">🏠 HomeVest</div>
+        <div class="partner-logo">⚡ TechSpace</div>
+        <div class="partner-logo">🌟 StarGroup</div>
+        <div class="partner-logo">🔷 DiamondDev</div>
+        <!-- Duplicate for seamless scroll -->
+        <div class="partner-logo">🏛️ Gulf Bank</div>
+        <div class="partner-logo">🏗️ BuildCorp</div>
+        <div class="partner-logo">🌍 Global Properties</div>
+        <div class="partner-logo">📊 MarketPro</div>
+        <div class="partner-logo">🏠 HomeVest</div>
+        <div class="partner-logo">⚡ TechSpace</div>
+        <div class="partner-logo">🌟 StarGroup</div>
+        <div class="partner-logo">🔷 DiamondDev</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge" data-key="contact-badge">Contact Us</div>
+        <h2 class="section-title">
+          <span data-key="contact-title1">Let's Start Your</span><br>
+          <span class="highlight" data-key="contact-title2">Next Project</span>
+        </h2>
+        <p class="section-desc" data-key="contact-desc">Ready to take the next step? Get in touch with our team to discuss how we can help you achieve your real estate goals.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="contact-details">
+            <div class="contact-detail">
+              <div class="contact-detail-icon">📞</div>
+              <div>
+                <h4 data-key="contact-phone-label">Call Us</h4>
+                <p data-key="contact-phone-value">+971 4 123 4567</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">✉️</div>
+              <div>
+                <h4 data-key="contact-email-label">Email Us</h4>
+                <p data-key="contact-email-value">info@elite-realestate.com</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">📍</div>
+              <div>
+                <h4 data-key="contact-location-label">Visit Us</h4>
+                <p data-key="contact-location-value">Dubai Marina, Tower A, Floor 25</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">🕐</div>
+              <div>
+                <h4 data-key="contact-hours-label">Working Hours</h4>
+                <p data-key="contact-hours-value">Sun - Thu: 9AM - 6PM</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="#" class="contact-social">𝕏</a>
+            <a href="#" class="contact-social">in</a>
+            <a href="#" class="contact-social">📘</a>
+            <a href="#" class="contact-social">📸</a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper reveal-right">
+          <form class="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label data-key="form-name-label">Full Name</label>
+                <input type="text" data-key="form-name" placeholder="Enter your name" required>
+              </div>
+              <div class="form-group">
+                <label data-key="form-email-label">Email Address</label>
+                <input type="email" data-key="form-email" placeholder="Enter your email" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label data-key="form-phone-label">Phone Number</label>
+                <input type="tel" data-key="form-phone" placeholder="Enter your phone">
+              </div>
+              <div class="form-group">
+                <label data-key="form-service-label">Service Interested In</label>
+                <select>
+                  <option data-key="form-service-ph">Select a service</option>
+                  <option data-key="form-service-opt1">Real Estate Marketing</option>
+                  <option data-key="form-service-opt2">Project Management</option>
+                  <option data-key="form-service-opt3">Property Valuation</option>
+                  <option data-key="form-service-opt4">Investment Consulting</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label data-key="form-message-label">Your Message</label>
+              <textarea data-key="form-message" placeholder="Tell us about your project..."></textarea>
+            </div>
+            <button type="submit" class="form-submit" data-key="form-submit">Send Message ✉</button>
+            <div class="form-success" style="display:none; margin-top:16px; padding:14px; background:rgba(34,197,94,0.15); border:1px solid rgba(34,197,94,0.3); border-radius:12px; color:#4ade80; text-align:center; font-weight:600;"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta">
+    <div class="container">
+      <div class="cta-inner reveal-scale">
+        <h2 data-key="cta-title">Ready to Transform Your Real Estate Vision?</h2>
+        <p data-key="cta-desc">Partner with us to unlock the full potential of your property investments and bring your development projects to life.</p>
+        <div class="cta-buttons">
+          <a href="#contact" class="btn-primary" data-key="cta-btn1">Start Your Project →</a>
+          <a href="#contact" class="btn-secondary" data-key="cta-btn2">Schedule a Call</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <div class="nav-logo-icon">E</div>
+            <div class="nav-logo-text">Elite <span>Real Estate</span></div>
+          </a>
+          <p data-key="footer-desc">Your trusted partner in real estate marketing and project management. Building dreams, delivering results since 2010.</p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social">𝕏</a>
+            <a href="#" class="footer-social">in</a>
+            <a href="#" class="footer-social">📘</a>
+            <a href="#" class="footer-social">📸</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-key="footer-col-links">Quick Links</h4>
+          <div class="footer-links">
+            <a href="#about" class="footer-link" data-key="footer-link-about">About Us</a>
+            <a href="#projects" class="footer-link" data-key="footer-link-projects">Our Projects</a>
+            <a href="#team" class="footer-link" data-key="footer-link-team">Our Team</a>
+            <a href="#" class="footer-link" data-key="footer-link-careers">Careers</a>
+            <a href="#" class="footer-link" data-key="footer-link-blog">Blog</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-key="footer-col-services">Services</h4>
+          <div class="footer-links">
+            <a href="#" class="footer-link">Real Estate Marketing</a>
+            <a href="#" class="footer-link">Project Management</a>
+            <a href="#" class="footer-link">Property Valuation</a>
+            <a href="#" class="footer-link">Investment Consulting</a>
+            <a href="#" class="footer-link">Property Management</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-key="footer-col-contact">Contact Info</h4>
+          <div class="footer-links">
+            <span class="footer-link">📞 +971 4 123 4567</span>
+            <span class="footer-link">✉️ info@elite-realestate.com</span>
+            <span class="footer-link">📍 Dubai Marina, UAE</span>
+            <span class="footer-link">🕐 Sun-Thu: 9AM-6PM</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-key="footer-rights">© 2026 Elite Real Estate. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#" data-key="footer-privacy">Privacy Policy</a>
+          <a href="#" data-key="footer-terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top">↑</button>
+
+  <!-- Scripts -->
+  <script src="js/script.js"></script>
+</body>
+</html>
